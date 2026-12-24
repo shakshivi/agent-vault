@@ -3,9 +3,9 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev -p 3000",
+    "dev": "node --env-file=../.env --experimental-strip-types src/index.ts",
     "build": "next build",
-    "start": "next start -p 3000"
+    "start": "node --experimental-strip-types src/index.ts"
   },
   "dependencies": {
     "next": "^15.1.0",
